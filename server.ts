@@ -8,7 +8,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const PORT = Number(process.env.PORT || 3000);
-const MODEL_NAME = 'gemini-3.8-flash';
+const MODEL_NAME = 'gemini-4-hydrogen';
 
 interface ChatTurn {
   role: 'user' | 'model';
