@@ -1,0 +1,6 @@
+{
+  "name": "Centrum",
+  "description": "Interactive centered particle sculpture that moves and reshapes dynamically with your cursor.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
