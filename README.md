@@ -87,3 +87,7 @@ npm run lint
 4. **Prefira um ambiente silencioso (ou fones de ouvido)**: ruídos de fundo podem gerar palavras parciais inesperadas ou interferir na detecção da palavra de ativação `"Centrum"`.
 5. **Privacidade do `localStorage` — não dite dados sensíveis**: todas as memórias (`centrum_memoria_usuario`) e preferências de voz (`centrum_voz_config`) ficam gravadas apenas localmente no seu navegador, sem autenticação ou criptografia de conta. **Não dite senhas, números de cartão, documentos ou informações confidenciais.**
 6. **Limitações atuais do protótipo**: nesta fase, o Centrum ainda **não realiza buscas na internet em tempo real** e **não garante exatamente a mesma voz sintética em todos os dispositivos ou navegadores** (pois usa as vozes nativas instaladas em cada sistema). Para detalhes técnicos e próximos passos, consulte [`docs/STATUS_E_ARQUITETURA.md`](docs/STATUS_E_ARQUITETURA.md).
+
+## Fluxo de Desenvolvimento
+- **`main`**: Código estável e validado. Não recebe commits diretos.
+- **`dev`**: Área de testes e integração. Todas as alterações devem ser enviadas para esta branch e testadas antes de abrir um Pull Request para a `main`.
